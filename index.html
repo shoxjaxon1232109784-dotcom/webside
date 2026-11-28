@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=    header>
+        <div class="logo">
+          <span>F</span> Fudo</div>
+        <nav>
+            <a href="#">Why Fudo?</a>
+            <a href="#">Services</a>
+            <a href="#">Menu</a>
+            <a href="#">Contact</a>
+        </nav>
+        <div class="nav-actions">
+            <!-- Dark Mode almashtirish tugmasi -->
+            <button class="theme-btn" id="themeToggle">🌙 Dark Mode</button>
+            <button class="login-btn">Login</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <div class="badge">More than Faster 🍒</div>
+            <h1>Be The Fastest In Delivering Your <span>Food</span></h1>
+            <p>Our job is to filling your tummy with delicious food and with fast and free delivery.</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn-primary">Get Started</a>
+                <a href="#" class="btn-secondary">▶️ Watch Video</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="circle-bg">
+               
+                <img src="images/image.png" alt="Food">
+            </div>
+
+            <div class="floating-card card-courier">
+                <div>🛵</div>
+                <div>
+                    <strong>Richard Watson</strong><br>
+                    <small style="color: var(--subtext-color);">Food Courier</small>
+                </div>
+            </div>
+
+            <div class="floating-card card-pizza">
+                <div>🍕</div>
+                <div>
+                    <strong>Italian Pizza</strong><br>
+                    <span style="color: var(--primary-color); font-weight: bold;">$7.49</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const themeToggle = document.getElementById('themeToggle');
+        const body = document.body;
+
+        themeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            
+            if (body.classList.contains('dark-mode')) {
+                themeToggle.textContent = '☀️ Light Mode';
+            } else {
+                themeToggle.textContent = '🌙 Dark Mode';
+            }
+        });
+    </script>, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+</body>
+</html>
